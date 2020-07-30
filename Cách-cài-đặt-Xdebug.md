@@ -18,9 +18,8 @@ Lưu ý là đặt `xdebug.remote_port` sao cho ko bị đụng.
 ## 2. Cài PHP Xdebug extension
 - Cài VScode extension: felixfbecker.php-debug
 ## 3. Sử dụng Xdebug
-- Cập nhật file `launch.json`
-Menu VScode -> Run -> Add Configuration -> PHP -> launch.json
-- Cập nhật nội dung file như sau:
+- Mở Menu VScode -> Run -> Add Configuration -> PHP -> launch.json
+- Cập nhật nội dung file `launch.json` như sau:
 
 ```json
 {
