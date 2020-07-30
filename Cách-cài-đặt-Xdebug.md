@@ -1,8 +1,11 @@
 ## 1. Cài đặt Xdebug
+
 `sudo apt-get install php-xdebug`
 
 Tiếp theo là ghi nội dung cấu hình php vào file php-info.txt rồi copy chúng vào ô input trên [trang Xdebug](https://xdebug.org/wizard.php) Bằng lệnh sau
+
 `php -i > php-info.txt`
+
 Copy paste nội dung vào trang chủ
 Làm theo hướng dẫn của nó để cài Xdebug
 Mở file `/etc/php/7.3/apache2/` và thêm dòng sau: 
