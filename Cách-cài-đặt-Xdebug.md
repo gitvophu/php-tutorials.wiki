@@ -8,7 +8,7 @@ Tiếp theo là ghi nội dung cấu hình php vào file php-info.txt rồi copy
 
 Copy paste nội dung vào trang chủ
 Làm theo hướng dẫn của nó để cài Xdebug
-Mở file `/etc/php/7.3/apache2/` và thêm dòng sau: 
+Mở file `/etc/php/7.3/apache2/php.ini` và thêm dòng sau: 
 
 ```
 [xdebug]
