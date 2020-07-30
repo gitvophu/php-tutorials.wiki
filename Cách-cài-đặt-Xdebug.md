@@ -51,5 +51,5 @@ Menu VScode -> Run -> Add Configuration -> PHP -> launch.json
 }
 ```
 - Lưu ý : có thêm mục `ignore` để tránh bị lỗi khi debug Laravel
-
+- Sau đó đặt breakpoint, Run Listen Debug, chạy web và tiến hành debug
 
