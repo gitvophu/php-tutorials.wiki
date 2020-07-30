@@ -1,4 +1,4 @@
-##1. Cài đặt Xdebug
+## 1. Cài đặt Xdebug
 `sudo apt-get install php-xdebug`
 
 Tiếp theo là ghi nội dung cấu hình php vào file php-info.txt rồi copy chúng vào ô input trên [trang Xdebug](https://xdebug.org/wizard.php) Bằng lệnh sau
@@ -15,9 +15,9 @@ xdebug.remote_autostart=1
 zend_extension = /usr/lib/php/20180731/xdebug.so
 ```
 Lưu ý là đặt `xdebug.remote_port` sao cho ko bị đụng.
-## Cài PHP Xdebug extension
+## 2. Cài PHP Xdebug extension
 - Cài VScode extension: felixfbecker.php-debug
-##2. Sử dụng Xdebug
+## 3. Sử dụng Xdebug
 - Cập nhật file `launch.json`
 Menu VScode -> Run -> Add Configuration -> PHP -> launch.json
 - Cập nhật nội dung file như sau:
